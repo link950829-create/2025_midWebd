@@ -1,0 +1,231 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================================
+   導覽列
+   ============================================ */
+
+nav {
+    background: #1E90FF;
+}
+
+nav ul {
+    list-style: none; 
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255,255,255,0.1);
+    border-bottom: 3px solid #FFD700;
+}
+
+nav ul li a.active {
+    background-color: rgba(255,255,255,0.2);
+    border-bottom: 3px solid #FFD700;
+}
+
+
+/* ============================================
+    雙欄
+   ============================================ */
+
+/* 左邊 */
+.Info {
+    position: absolute;
+    top: 65px;
+    left: 10px;
+    width: 28%;
+    max-width: 350px;
+    background-color: #E0F7FF;
+    text-align: center;
+    padding: 20px;
+} 
+
+.Info img {
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+/* 右邊 */
+.Contend {
+    position: absolute;
+    left: 32%;
+    top: 65px;
+    padding: 20px;
+    width: 65%;
+}
+
+.Contend h1 {
+    color: #1E90FF;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.Contend p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.Contend strong {
+    color: #1E90FF;
+}
+
+.Contend em {
+    color: #20B2AA;
+    font-style: italic;
+}
+
+/* ============================================
+   相簿頁面
+   ============================================ */
+
+/* hovwer */
+.hover-container {
+    display: flex;
+    padding-left: 580px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.image-wrapper {
+    position: relative;
+    width: 400px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.base-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.overlay-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.overlay-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-wrapper:hover .overlay-effect {
+    opacity: 1;
+}
+
+/* Image Map */
+
+.map-container {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.map-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+/* ============================================
+    表格樣式切換
+   ============================================ */
+
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+#oceanTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px auto;
+    font-size: 16px;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+#oceanTable th {
+    background-color: #1E90FF;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+#oceanTable td {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+
+/* 5張拍立得 */
+.polaroid-frame img {
+    width: 50%;
+    height: auto;
+    display: block;
+    border-radius: 3px;
+    padding-left: 385px;
+}
+
+.polaroid-caption {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: #333;
+    font-family: 'Courier New', monospace;
+}
+
+.polaroid-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+#imageCounter {
+    font-size: 1.1em;
+    color: #555;
+    font-weight: 500;
+}
+
+/* 連結我們部分 */
+.Contact{
+    text-align: center;
+}

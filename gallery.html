@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>YU-SHEN Dame Space - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="showcase.html">Showcase</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <h2>Hover</h2>
+    <div class="hover-container">
+        <div class="image-wrapper">
+            <img src="https://t3.ftcdn.net/jpg/07/27/58/34/240_F_727583496_wExqNNS4Q8n5jKwWNesAGop9rPkbFvv4.jpg" 
+                    class="base-image">
+            <div class="overlay-effect">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Coral_Outcrop_Flynn_Reef.jpg/330px-Coral_Outcrop_Flynn_Reef.jpg" 
+                    class="overlay-image">
+            </div>
+        </div>
+    </div>
+
+
+    <h2>Img Map</h2>
+    <div class="map-container">
+        <img src="https://as2.ftcdn.net/v2/jpg/16/75/42/85/1000_F_1675428533_Jg4AaJSn9kvO0XyUDib3lmfR0weNhjBn.jpg" 
+                id="oceanMap"
+                usemap="#oceanmap">
+        
+        <map name="oceanmap">            
+            <!-- 中間：鯨區 2 鯨網 -->
+            <area shape="poly"  
+                href="https://www.huadong.com.tw/" 
+                data-original-coords="0,700,500,200,700,500,100,200,">
+        </map>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
